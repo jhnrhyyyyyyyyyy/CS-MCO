@@ -1,0 +1,560 @@
+/* General body styling */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f4f6f8;
+    margin: 0;
+    padding: 0;
+    color: #333;
+}
+
+/* Top bar */
+.top {
+    background-color: #2f80ed;
+    color: white;
+    padding: 15px 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.top a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.top a:hover {
+    text-decoration: underline;
+}
+
+/* Container boxes */
+.box {
+    background-color: white;
+    padding: 20px;
+    margin: 20px auto;
+    max-width: 900px;
+    border-radius: 8px;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+}
+
+/* Headings */
+h3, h4 {
+    margin-top: 0;
+}
+
+/* Forms */
+form label {
+    display: block;
+    margin: 10px 0 5px;
+    font-weight: bold;
+}
+
+form input[type="text"],
+form input[type="email"],
+form input[type="password"],
+form select,
+form textarea {
+    width: 100%;
+    padding: 8px 10px;
+    margin-bottom: 10px;
+    border-radius: 4px;
+    border: 1px solid #ccc;
+    box-sizing: border-box;
+    font-size: 0.95em;
+}
+
+form textarea {
+    resize: vertical;
+}
+
+form button {
+    background-color: #2f80ed;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 4px;
+    cursor: pointer;
+    font-weight: bold;
+    font-size: 0.95em;
+    transition: background-color 0.3s ease;
+}
+
+form button:hover {
+    background-color: #1366d6;
+}
+
+/* Links inside forms */
+form a {
+    color: #2f80ed;
+    text-decoration: none;
+    font-size: 0.9em;
+}
+
+form a:hover {
+    text-decoration: underline;
+}
+
+/* Tables */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+    font-size: 0.95em;
+}
+
+table th, table td {
+    padding: 10px;
+    text-align: left;
+    border-bottom: 1px solid #ddd;
+}
+
+table th {
+    background-color: #f0f2f5;
+}
+
+/* Status badges */
+td span.status {
+    padding: 4px 8px;
+    border-radius: 4px;
+    color: white;
+    font-size: 0.85em;
+    font-weight: bold;
+}
+
+td span.pending { background-color: #f4b400; }
+td span.approved { background-color: #0f9d58; }
+td span.cancelled { background-color: #db4437; }
+
+/* Hover effect */
+tr:hover {
+    background-color: #f9f9f9;
+}
+
+/* Buttons in table */
+button {
+    padding: 5px 10px;
+    border-radius: 4px;
+    border: none;
+    cursor: pointer;
+    font-size: 0.85em;
+    margin-right: 5px;
+}
+
+button:hover {
+    opacity: 0.85;
+}
+
+button[type="submit"] {
+    background-color: #2f80ed;
+    color: white;
+}
+
+button[name="action"][value="approve"] {
+    background-color: #0f9d58;
+    color: white;
+}
+
+button[name="action"][value="cancel"] {
+    background-color: #db4437;
+    color: white;
+}
+
+/* Responsive adjustments */
+@media (max-width: 600px) {
+    .top {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+    table th, table td {
+        font-size: 0.85em;
+        padding: 8px;
+    }
+    form input, form select, form textarea, form button {
+        font-size: 0.9em;
+    }
+}
+
+/* Notifications */
+.notice {
+    padding: 10px;
+    margin-bottom: 15px;
+    border-radius: 4px;
+    color: white;
+    font-weight: bold;
+}
+
+.notice.error { background-color: #db4437; }
+.notice.success { background-color: #0f9d58; }
+/* Body */
+body {
+    font-family: 'Arial', sans-serif;
+    background: #f4f7f8;
+    margin: 0;
+    padding: 0;
+    color: #333;
+}
+
+/* Top Bar */
+.top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #4CAF50;
+    color: #fff;
+    padding: 15px 30px;
+    font-weight: 500;
+}
+
+.top a { color: #fff; text-decoration: none; }
+
+/* Dashboard Container */
+.dashboard-container {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+    padding: 20px;
+}
+
+/* Cards */
+.box, .login-box, .pending-card {
+    background: #fff;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+/* Forms */
+input, select, textarea {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 15px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+}
+
+button {
+    width: 100%;
+    padding: 10px;
+    background: #4CAF50;
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+    margin-top: 5px;
+}
+button:hover { background: #45a049; }
+
+/* Table */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 10px;
+}
+
+table th, table td { padding: 10px; text-align: left; }
+table tr:nth-child(even) { background: #f4f7f8; }
+table tr:hover { background: #e0f2f1; }
+
+/* Status badges */
+.status-badge {
+    padding: 4px 8px;
+    border-radius: 5px;
+    color: #fff;
+    font-weight: 500;
+}
+.status-pending { background: #FFC107; }
+.status-approved { background: #4CAF50; }
+.status-cancelled { background: #F44336; }
+
+/* Pending Cards */
+.pending-card {
+    margin-bottom: 15px;
+    border-left: 5px solid #FFC107;
+    padding-left: 15px;
+}
+.pending-card h5 { margin: 5px 0; }
+.pending-card p { margin: 3px 0; }
+
+/* Responsive */
+@media (max-width: 900px) { .dashboard-container { flex-direction: column; } }
+
+/* Login/Register Cards */
+.login-box h2 {
+    text-align: center;
+    font-size: 28px;
+    margin-bottom: 25px;
+}
+/* Body */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: #f0f2f5;
+    margin: 0;
+    padding: 0;
+    color: #333;
+}
+
+/* Top Bar */
+.top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #1976d2;
+    color: #fff;
+    padding: 20px 40px;
+    font-size: 18px;
+    font-weight: 500;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+.top a {
+    color: #fff;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+/* Dashboard Container */
+.dashboard-container {
+    display: flex;
+    gap: 30px;
+    flex-wrap: wrap;
+    padding: 30px 50px;
+}
+
+/* Cards */
+.box, .login-box, .pending-card {
+    background: #fff;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 6px 20px rgba(0,0,0,0.1);
+    flex: 1 1 45%;
+    min-width: 450px;
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+.box:hover, .pending-card:hover, .login-box:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 25px rgba(0,0,0,0.15);
+}
+
+/* Login/Register Box */
+.login-box {
+    max-width: 500px;
+    margin: 60px auto;
+}
+
+/* Forms */
+input, select, textarea {
+    width: 100%;
+    padding: 14px;
+    margin-bottom: 20px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    font-size: 16px;
+    box-sizing: border-box;
+}
+
+button {
+    width: 100%;
+    padding: 14px;
+    background: #1976d2;
+    color: #fff;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 16px;
+    font-weight: 600;
+    transition: background 0.2s;
+}
+
+button:hover {
+    background: #1565c0;
+}
+
+/* Error / Success */
+.error {
+    background: #fdecea;
+    color: #b71c1c;
+    padding: 12px;
+    border-radius: 6px;
+    margin-bottom: 15px;
+}
+.success {
+    background: #e8f5e9;
+    color: #2e7d32;
+    padding: 12px;
+    border-radius: 6px;
+    margin-bottom: 15px;
+}
+
+/* Table */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+    font-size: 16px;
+}
+table th, table td {
+    padding: 12px 15px;
+    text-align: left;
+}
+table tr:nth-child(even) { background: #f7f9fc; }
+table tr:hover { background: #e3f2fd; }
+
+/* Status badges */
+.status-badge {
+    padding: 6px 12px;
+    border-radius: 10px;
+    color: #fff;
+    font-weight: 500;
+    font-size: 14px;
+}
+.status-pending { background: #ffb300; }
+.status-approved { background: #43a047; }
+.status-cancelled { background: #e53935; }
+
+/* Pending Requests Card */
+.pending-card {
+    margin-bottom: 20px;
+    border-left: 6px solid #ffb300;
+    padding-left: 20px;
+}
+.pending-card h5 {
+    margin: 5px 0;
+    font-size: 18px;
+    color: #1976d2;
+}
+.pending-card p { margin: 4px 0; }
+
+/* Dashboard Headings */
+.box h4 {
+    margin-bottom: 20px;
+    color: #1976d2;
+    font-size: 22px;
+    border-bottom: 2px solid #1976d2;
+    padding-bottom: 6px;
+}
+
+/* Responsive */
+@media (max-width: 1200px) { .dashboard-container { flex-direction: column; align-items: center; } }
+/* Logout button styling */
+.btn-logout {
+    background: #e74c3c; /* vibrant red */
+    color: #fff;
+    padding: 10px 20px;
+    border-radius: 8px;
+    font-weight: 600;
+    text-decoration: none;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+}
+
+.btn-logout:hover {
+    background: #c0392b; /* darker red on hover */
+    transform: translateY(-2px);
+    box-shadow: 0 6px 15px rgba(0,0,0,0.2);
+}
+
+.btn-logout:active {
+    transform: translateY(0);
+    box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+}
+/* Login/Register Card - compact and centered */
+.login-box {
+    max-width: 380px;       /* narrower than before */
+    margin: 80px auto;      /* vertically centered on desktop */
+    padding: 35px 25px;
+    background: #fff;
+    border-radius: 12px;
+    box-shadow: 0 6px 20px rgba(0,0,0,0.12);
+    text-align: center;
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.login-box:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 25px rgba(0,0,0,0.15);
+}
+
+/* Login title */
+.login-box h2 {
+    font-size: 28px;
+    color: #1976d2;
+    margin-bottom: 10px;
+    font-weight: 700;
+}
+
+/* Subtitle */
+.login-box p {
+    font-size: 0.95em;
+    color: #636e72;
+    margin-bottom: 25px;
+}
+
+/* Form inputs */
+.login-box input[type="email"],
+.login-box input[type="password"] {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 18px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    font-size: 15px;
+    transition: all 0.3s ease;
+}
+
+.login-box input:focus {
+    border-color: #1976d2;
+    box-shadow: 0 0 5px rgba(25,118,210,0.4);
+    outline: none;
+}
+
+/* Login button */
+.login-box button {
+    width: 100%;
+    padding: 14px;
+    background: #1976d2;
+    color: #fff;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.login-box button:hover {
+    background: #1565c0;
+    transform: translateY(-2px);
+}
+
+/* Links */
+.login-box a {
+    color: #1976d2;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.login-box a:hover {
+    text-decoration: underline;
+}
+
+/* Error / success messages */
+.error, .success {
+    padding: 12px;
+    margin-bottom: 15px;
+    border-radius: 6px;
+    font-weight: 600;
+    font-size: 0.95em;
+}
+
+.error { background: #fdecea; color: #b71c1c; }
+.success { background: #e8f5e9; color: #2e7d32; }
+
+/* Responsive for mobile */
+@media (max-width: 500px) {
+    .login-box {
+        padding: 25px 20px;
+        margin: 50px auto;
+    }
+    .login-box h2 { font-size: 24px; }
+}
